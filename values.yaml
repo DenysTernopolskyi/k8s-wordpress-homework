@@ -1,0 +1,11 @@
+wordpressUsername: admin
+wordpressPassword: admin123
+resourcesPreset: nano
+
+mariadb:
+  primary:
+    persistence:
+      size: 2Gi
+
+persistence:
+  size: 2Gi
